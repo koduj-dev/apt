@@ -5,44 +5,44 @@ Origin: koduj-dev
 Label: koduj-dev
 Suite: stable
 Codename: stable
-Date: Fri, 20 Nov 2026 07:46:03 UTC
+Date: Tue, 01 Dec 2026 00:50:43 UTC
 Architectures: amd64 arm64
 Components: main
 Description: koduj-dev APT repository — Docker Commander (dockercmd) and Context Commander (ccd)
 MD5Sum:
- f14019f123f5a74e4c116c10cd4fa0b5 1420 main/binary-amd64/Packages
- 13bcbafb53f7afd3b44cc6c4a2c3ced5 791 main/binary-amd64/Packages.gz
+ 44bb4842958c9c5d77580e2c060dae09 1420 main/binary-amd64/Packages
+ d52491fd5e2feba2033a5705a434a0f3 793 main/binary-amd64/Packages.gz
  485e5ede8dc31b034d78c3eb65c85f80 189 main/binary-amd64/Release
- af5784194f8b4b4dfbc1495676a1fd77 1420 main/binary-arm64/Packages
- 2e12c3d43c15502b2cceefcc6ce2a927 791 main/binary-arm64/Packages.gz
+ 3324b10a0be8df677e45e74f492b8ecc 1420 main/binary-arm64/Packages
+ 6284401e9687c5bc1b10dcd79f8debae 792 main/binary-arm64/Packages.gz
  c9915f04ca26b368407da8a290c5f6b6 189 main/binary-arm64/Release
 SHA1:
- 8c0bc04222af6630f6e485685411084ee30e5ae1 1420 main/binary-amd64/Packages
- 20929d53e83f53a19c7b05c85e9de18e64ad72f3 791 main/binary-amd64/Packages.gz
+ 482d8155bee1e559be6dd7c3736a9747df3b2634 1420 main/binary-amd64/Packages
+ 5dd25a929adf63781ad4b2801cf237b740f12cbd 793 main/binary-amd64/Packages.gz
  7b87679a8be6a4d751d56c6fdcfc8b2e83176555 189 main/binary-amd64/Release
- e76964f62b28ef3fe08b079bc31b9d07bb55e7b3 1420 main/binary-arm64/Packages
- ada6afc41ecdfad269eede17b2056beff766e335 791 main/binary-arm64/Packages.gz
+ 2b2fabdd3c4d708292b4eb8a212ba08f1ad06be2 1420 main/binary-arm64/Packages
+ 6d795c2bf1816b296754762c094fad888a06c613 792 main/binary-arm64/Packages.gz
  02a38a121640ef9b0232f481af3d6b1329a8b051 189 main/binary-arm64/Release
 SHA256:
- 7c27166809ee66398a98dba4b2520c767c8e51f06feff4731edfcb3d369f33dc 1420 main/binary-amd64/Packages
- 93c3e881bb5a3f106a2c9b4e832b40f283989629596a8bf4451437814ec70a53 791 main/binary-amd64/Packages.gz
+ 73ca97a607047820fb07ea9afb28a187116e75ad8e298855a5a1596b6cec88c1 1420 main/binary-amd64/Packages
+ 48b815fd733bc5860290834080243eb04321d678decb286288825e9bcb3d3aa9 793 main/binary-amd64/Packages.gz
  17dd3568b110d7b45bdaff9034339592a036ece9871440020f093b4e759be48b 189 main/binary-amd64/Release
- 2d0fa6938ccf2210d5b6664d619984736de552ba1aaf62e8706c3ce98a4f0701 1420 main/binary-arm64/Packages
- af010b0bbd596c2a11c0330daf59abd7f4b4f7292076327bc099fb399f304e6a 791 main/binary-arm64/Packages.gz
+ 6f4e0bf785e4d6d5fdb5b3374e76f0ba5e83981b3931c84cb0e7a7547b9cdc3b 1420 main/binary-arm64/Packages
+ a9d9db41de70dfdd23394d0e6ebe123f5a4dc64d24dc1e97a44e03f4ed6caced 792 main/binary-arm64/Packages.gz
  293fb5c71738b9e6d0889c8a1d10021ce72ad1382e8e603fd9a83a01181fac47 189 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE8WlePiwQw2ADesOZOJK6ansjE3kFAmr/+rsACgkQOJK6ansj
-E3lEzQ/+L0rTIGXzFI4uTNp67Au6jS5/s5lZIBIMQjCuGKawrG8jB6f8eX7ES8DN
-p66C6Ds9HUwyuaveE2qaybPfMz7A/kkAJu9pj7G8Gx/dI8bugoVwxkQR+Bn9J3mx
-rzxwX+5tTgWfV9Fgps+yTZdggufXmiJwSVCnPps2EahnS4i5V1Jpr6DCslC+bbD4
-4PaqLoCzDG6ESqX2hz/Ggfj75J2mDdlHWWFiVPK9IUmRamCeODLTqbgidXoZvvDr
-j4Z07nej5o+Lh7til4bHh4L4jMnkH4fwrxseDrgaxOroWXIxykvynghi3cgTcZIS
-/vjdx/EHuw46TAmZRm2CODg8VoVYPJ2K2/uxS06wtpvnPYTAVsZHLWKz1CE55+Df
-0gzlYVCtod1/a2nfrt7wcq+RWZcZlEmopz0dfjFA5/u83syUwiczvij9MChphuJO
-vN8h5xj9Qypx8wJlF99U62JquNrpicLHONGyLh4UNR4vTa2wuL3ULlLeR+KehQcN
-Jgn7QILn65YNm2VImHKVJ2XsYESfr+OH62fI7WNNmxZoTtYpd+q/Q6aydy4QPmfp
-SbWw/O76TQZdX50OzD5aHWl3g9QsdTNQQtshZsAWbk7J8OczDQkexYgfezpwog6c
-xG9zqdvuyyyR3mcluU5Grf+npWYixf1/AV26Jm5Ekk8KTJzTmjw=
-=18W0
+iQIzBAEBCgAdFiEE8WlePiwQw2ADesOZOJK6ansjE3kFAmsOGeMACgkQOJK6ansj
+E3l2Nw/9GbeBs2S86L4igHkXs7lyexXuBfCW7C1sXCQ79xWavLY4Ksagi8kZUW6t
+iReKUqdla+fwMp9A3dH4PnKKm1zMZrA/olfY0RM+R+OPpToUwmgs8H4DLJd1Utk/
+sAnkPASflQ15mtcEpvktj+77G1fzB9yShP4cr+nenBOd7ZnsK89hBBoZR1celk1g
+xM7ZG2+ks1Nf78YuKxUFsjLwsXy2G4BFQZUsatRs0gHLmVcEvGwqNLiH04Gm0or2
+/dacNg73evh2B2Dn7uyChlrQix67bx51IOLcWGyy4qQ5yw8suE6zpEEa8ac1e9DZ
+e9LaePNA/sCT9KE2ECvzG9R1q7LpF4CGuBG6SAwTluZtE1LsIa1vIqiQZWsIQiQP
+3Qwhi5MTtNE1F4UJWnN9zW+O7kscTRx3e9x41Lu/7Yc+vfLiCkXYB8CFDyr8iqCb
+vlMC/IvGwunSf+oZS04gpWn+rFhZGGqVKXc4e8pkhRr/wkqnNcIQeZ0Xszs8GCS6
+JhPXixxsUdT8m2vjbiARTImP0UIkhy/I/ilQJVEgJTzBzywkY4/QCu7Go5eA9ghL
+JQyasp4RH8H28QsYBsGMNXyYMshR2Bosl+5NB4ZvGlssSjXR2zh7XskxG54yv3mi
+BLuU4ZEnF2XHlDmnurODhFKTpgyfvEWx4mdpTHxEx+arMYGaMmU=
+=Bfgr
 -----END PGP SIGNATURE-----
