@@ -2,28 +2,28 @@ Origin: koduj-dev
 Label: koduj-dev
 Suite: stable
 Codename: stable
-Date: Tue, 01 Dec 2026 00:50:43 UTC
+Date: Tue, 01 Dec 2026 07:26:51 UTC
 Architectures: amd64 arm64
 Components: main
 Description: koduj-dev APT repository — Docker Commander (dockercmd) and Context Commander (ccd)
 MD5Sum:
- 44bb4842958c9c5d77580e2c060dae09 1420 main/binary-amd64/Packages
- d52491fd5e2feba2033a5705a434a0f3 793 main/binary-amd64/Packages.gz
+ 8d8560b21d36b692638c58dc20072512 1420 main/binary-amd64/Packages
+ 1aba9b910a87cc6522ebfd4f715c0947 793 main/binary-amd64/Packages.gz
  485e5ede8dc31b034d78c3eb65c85f80 189 main/binary-amd64/Release
- 3324b10a0be8df677e45e74f492b8ecc 1420 main/binary-arm64/Packages
- 6284401e9687c5bc1b10dcd79f8debae 792 main/binary-arm64/Packages.gz
+ e4efaaced8f04940367acc0f90192d92 1420 main/binary-arm64/Packages
+ bbb242e8f8e634f68ab4bf3bf5a506af 794 main/binary-arm64/Packages.gz
  c9915f04ca26b368407da8a290c5f6b6 189 main/binary-arm64/Release
 SHA1:
- 482d8155bee1e559be6dd7c3736a9747df3b2634 1420 main/binary-amd64/Packages
- 5dd25a929adf63781ad4b2801cf237b740f12cbd 793 main/binary-amd64/Packages.gz
+ 4f5faddf0dbaedbb76046232142a4776d305e47a 1420 main/binary-amd64/Packages
+ 3e173f53b7dd77b98ce9a109ebbe0af734d21e33 793 main/binary-amd64/Packages.gz
  7b87679a8be6a4d751d56c6fdcfc8b2e83176555 189 main/binary-amd64/Release
- 2b2fabdd3c4d708292b4eb8a212ba08f1ad06be2 1420 main/binary-arm64/Packages
- 6d795c2bf1816b296754762c094fad888a06c613 792 main/binary-arm64/Packages.gz
+ afb20da84860532f90a26adf09ac7e6cf7f63d40 1420 main/binary-arm64/Packages
+ ba8fbf1086da93f6fd04840a998de87d845eaf6e 794 main/binary-arm64/Packages.gz
  02a38a121640ef9b0232f481af3d6b1329a8b051 189 main/binary-arm64/Release
 SHA256:
- 73ca97a607047820fb07ea9afb28a187116e75ad8e298855a5a1596b6cec88c1 1420 main/binary-amd64/Packages
- 48b815fd733bc5860290834080243eb04321d678decb286288825e9bcb3d3aa9 793 main/binary-amd64/Packages.gz
+ 7eec63b17987b7302f5c810dd8ebff67372d8ce48ab165bede291a7220d0662a 1420 main/binary-amd64/Packages
+ 29ac7543df6b9a683a53e1267446c588d55451a3aa6b381883f4702ad7fb6aa8 793 main/binary-amd64/Packages.gz
  17dd3568b110d7b45bdaff9034339592a036ece9871440020f093b4e759be48b 189 main/binary-amd64/Release
- 6f4e0bf785e4d6d5fdb5b3374e76f0ba5e83981b3931c84cb0e7a7547b9cdc3b 1420 main/binary-arm64/Packages
- a9d9db41de70dfdd23394d0e6ebe123f5a4dc64d24dc1e97a44e03f4ed6caced 792 main/binary-arm64/Packages.gz
+ 47e46c25f2e2f5cea4c8109b877bcf0c78908a11a8a6fecb7ef67367e61ab1dc 1420 main/binary-arm64/Packages
+ 0c08b8e742079a368c48203ec443717b2e326242a3e385e1b3babdc7c09c00c2 794 main/binary-arm64/Packages.gz
  293fb5c71738b9e6d0889c8a1d10021ce72ad1382e8e603fd9a83a01181fac47 189 main/binary-arm64/Release
