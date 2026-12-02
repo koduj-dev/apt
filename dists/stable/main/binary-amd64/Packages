@@ -1,17 +1,17 @@
 Package: ccd
-Version: 0.1.0~beta.8
+Version: 0.1.0~beta.9
 Architecture: amd64
 Maintainer: koduj-dev <noreply@koduj.dev>
-Installed-Size: 24276
+Installed-Size: 24280
 Recommends: postgresql
 Homepage: https://github.com/koduj-dev/context-commander
 Priority: optional
 Section: admin
-Filename: pool/main/c/ccd/ccd_0.1.0~beta.8_amd64.deb
-Size: 9600554
-SHA256: a3a1ed3c6156618df7935d8c8dcdef7b7e4d4f09771a90e704945e5be19b581d
-SHA1: e9762880f6f4e16f15e8eb818b74581afc9866c3
-MD5sum: 7b8d92a23441b4f201e14d276aadbf85
+Filename: pool/main/c/ccd/ccd_0.1.0~beta.9_amd64.deb
+Size: 9600852
+SHA256: 769c68ddce091a252c8e3015f63c2879399b546abac2d6726c75ac00319d4354
+SHA1: 51c50c46fe2ecc472dd5226ff9e8218d31b2b4c3
+MD5sum: c9cef4720ae27169761ba823f3dd32f8
 Description: Self-hosted, vendor-neutral shared context and collaboration layer for
  humans and AI agents. ccd is a single Go binary serving the REST API and
  MCP server and web UI, backed by Postgres.
