@@ -17,19 +17,19 @@ Description: Self-hosted, vendor-neutral shared context and collaboration layer 
  MCP server and web UI, backed by Postgres.
 
 Package: dockercmd
-Version: 1.7.4
+Version: 1.7.5
 Architecture: amd64
 Maintainer: koduj-dev <noreply@koduj.dev>
-Installed-Size: 37740
+Installed-Size: 40400
 Recommends: docker.io | docker-ce
 Homepage: https://github.com/koduj-dev/docker-commander
 Priority: optional
 Section: admin
-Filename: pool/main/d/dockercmd/dockercmd_1.7.4_amd64.deb
-Size: 14088434
-SHA256: 90101febb895814d2cb59552fc9eb7afdb493fe82b4820b3c8cf191760f4cf80
-SHA1: 58d883aad72c7cad981bea52fa8a290ee3fc1122
-MD5sum: c2cfecca9c53961a62a4f22d6d2c56db
+Filename: pool/main/d/dockercmd/dockercmd_1.7.5_amd64.deb
+Size: 14831926
+SHA256: abaca85815b6042ffe6ed78c691d298a6ac2f8be8a176fc71bc2acc74bf1de0a
+SHA1: 4b7ebb7c6a39c2623f6c4c79d6be2164f58613cd
+MD5sum: b1d404c9f34ea802d96a4a9cdac33bbe
 Description: Monitor and control Docker from one self-contained binary.
  Docker Commander is a single CGO-free Go binary with an embedded web UI for
  containers, stacks, Compose projects, images, volumes, networks, logs, events,

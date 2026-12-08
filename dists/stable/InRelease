@@ -5,44 +5,44 @@ Origin: koduj-dev
 Label: koduj-dev
 Suite: stable
 Codename: stable
-Date: Fri, 04 Dec 2026 22:00:16 UTC
+Date: Tue, 08 Dec 2026 11:55:34 UTC
 Architectures: amd64 arm64
 Components: main
 Description: koduj-dev APT repository — Docker Commander (dockercmd) and Context Commander (ccd)
 MD5Sum:
- bb977f75c12860426c53aabb7c93f876 1422 main/binary-amd64/Packages
- 9e5885da92b97c4b94f675b1d4958150 794 main/binary-amd64/Packages.gz
+ 2af33b83951a86b33842a52796cab083 1422 main/binary-amd64/Packages
+ 825eb60bd8e8d62e2335eef6a3252354 794 main/binary-amd64/Packages.gz
  485e5ede8dc31b034d78c3eb65c85f80 189 main/binary-amd64/Release
- 26294c10622d7bc485c91eca13fa7907 1422 main/binary-arm64/Packages
- f9376d54ab7e9f99ca4224e92ba6eafb 792 main/binary-arm64/Packages.gz
+ 6fb1c74ced23b2fc3c1067c3c983f29a 1422 main/binary-arm64/Packages
+ cafa6ef611167c2ec20eab9bc1eee0a3 792 main/binary-arm64/Packages.gz
  c9915f04ca26b368407da8a290c5f6b6 189 main/binary-arm64/Release
 SHA1:
- 75e9e4ff706f5ef960c0acc81dd4679fc545970d 1422 main/binary-amd64/Packages
- d795489f4de9ebbe727736a9937e504a5a0ca44c 794 main/binary-amd64/Packages.gz
+ d9729be37ebcd54c979a3f2ac0bf1f9646698c34 1422 main/binary-amd64/Packages
+ 38a17ee1307939c068a2bdd8fcd666fa27e7f0ec 794 main/binary-amd64/Packages.gz
  7b87679a8be6a4d751d56c6fdcfc8b2e83176555 189 main/binary-amd64/Release
- 2b7fe04906e6fc7568106c841af7c039dd9372d5 1422 main/binary-arm64/Packages
- 926b86fa98ddde2b1eafff02aaeb231f5632b04f 792 main/binary-arm64/Packages.gz
+ 5b06326fe5941b3d4701c2727079b30bf901f00a 1422 main/binary-arm64/Packages
+ 0d1ea5c4525c0eb1860fbd49d5e25d5b582f5876 792 main/binary-arm64/Packages.gz
  02a38a121640ef9b0232f481af3d6b1329a8b051 189 main/binary-arm64/Release
 SHA256:
- 6fb575d0188b30c9764d265d498a41f2c1997c9eda636b7c3a2843e8b31d8748 1422 main/binary-amd64/Packages
- 368bf5c4e2b2c3944f1eb02248b459d7fbaf45617383f5e686f2e55456958b2e 794 main/binary-amd64/Packages.gz
+ 77aa39ee857a9865f7e0fdeb171877f64f67f071a15870fbf575098990a9ca3f 1422 main/binary-amd64/Packages
+ 129399034b9e3361312b47dd4096eb75ad97351b56ff28a2617670fff6da7784 794 main/binary-amd64/Packages.gz
  17dd3568b110d7b45bdaff9034339592a036ece9871440020f093b4e759be48b 189 main/binary-amd64/Release
- 5a3191f4069c1bae3eb27dcc6bcc137bc0cfe3d88f2eba0be81eee40070b234d 1422 main/binary-arm64/Packages
- 5d0efceaefe08d4e955f402ff1de11d254972dad18498a32e6a4985fbafcc98a 792 main/binary-arm64/Packages.gz
+ 415644b97f641a2a6e30d2d69efd71ad19d8c31c260d1cdf627881ade0bfb05b 1422 main/binary-arm64/Packages
+ 157bd40dbe3b9fe1afdedf4f401d69b9b63cbee57ced9fad99f2bf7a2b6cb309 792 main/binary-arm64/Packages.gz
  293fb5c71738b9e6d0889c8a1d10021ce72ad1382e8e603fd9a83a01181fac47 189 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE8WlePiwQw2ADesOZOJK6ansjE3kFAmsTN/AACgkQOJK6ansj
-E3n8nw//bggUFAhNULq4ti4IWhKK8hYLFvkAvSc1ObytbuKyNABeyow2/Xvrwb5d
-NcuDxDmFgeW3Y5iwoKY75XsyqClT4CMykjXylE5LyJbINYEEKxWFgi122tNe13zr
-DH1SQwwKGSXW5usmpJILcHkyxx+PC4QdL3GS5C0ZR7LkGtDUo3YbbUyZcax4DvXh
-Jx2ZolYpl5FLaXepfhfbkeo4/lHcfwS00AyAye+2JS31YvPo4mmxdoqIVEXMJX3c
-EcKUiyAfL9IoXO7iQAB5rMOYX56OlD3H8XS6EwxFRccOkGHbTtoPcAl2b0kR3Qvg
-hqX82fG3D97yoyF729bwHwDcdP/buUoTddAPCHTPQC2iedwMKuKhZyO7vWz7A1oD
-fuBWDlsdzKiYubQ4BG2e4ckB9lEjhzXv6JDCl0D8sAqRooCwZo/pPZZzpJlUYQSc
-hNHgoAnAhj34hVpr4/PxFLxSlLFdrgN7IWrNna/bhrREI/iWxS478G4lhRZGladk
-XfkaV+hDYMuazJ+6ye+iBeX0Ih8e1aYw1jf9PHzk+6wIAIFXdH+Gh9SNq0ZG27mc
-qXQHRrsDMTAFRwTtjmrsWi/Zx4oU3ivXbRL24KHyWt7WfEyoDzcAZkxghDHWy+jd
-e7BTnnJ+mB39XAFNhuEm2eOL1wWQh85d8ONLc19UAj/DxwYbL6c=
-=RZrt
+iQIzBAEBCgAdFiEE8WlePiwQw2ADesOZOJK6ansjE3kFAmsX8DYACgkQOJK6ansj
+E3npxA//WkStgol4ca9VOQ/nJ+F3PPn9uvI2qL9WlvZgQJ/H//YU17kGmeM7nsHU
+d9bjCmhPH5KMnGho1g9VRorfCBZVMmOkbqkonZmOjIQ+Z7xFodPKag7ocUlDIbbQ
+Oy4UifG6gKdDkUzPyeUxdJuem9Zby5cLVLLtoWWgOM0uXXmkJh/g0xrTn0H7voKP
+OLZvma2vnDlXcHt+XsbBqMs3hFv66CXcnDD/uMeXNvYZpArnmir3GF6G8kc4MPqz
+FgPpXSRiQp12tdeT+aCJtKtsSSHeEb7NhNfVwxqkLmjtcIEcPfRcnp7EQYqho/Ap
+Yp3IDYlY91d90u0XwRV+2qBeU+AbSlbE4ijXb2XnBSSumtmt2bgWeOz+SobM6tt7
+dtCRMLxRUXGYX9F3nLqYaqSHWhvUbq1z/2GwR/j8BDf8SJFWLvBy1QVdH8m44xlR
+zir/c0xzxltkJ38Ez8v9J8Q4l/HDoAqlBIlMxpCHcFaFYcOr+AjDmeK+UtdAew1G
+J/eswrwqz9aDxummcDaj/DBu2tyHm3ZvQr/Nx3xQxLdAIiKuJsPSAyenKQc7Ab1W
+upFU5YtLxevdGypjSHxjnu1IN2L65Fi+YYO+uEmTtnYx2+h9z5FHHwC7Uv3+bfoS
+34yMMtiNP6YPXZeux0yaebupsitBZSiy273w6m+NgFnH7aBH5gk=
+=J1cL
 -----END PGP SIGNATURE-----
